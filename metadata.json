@@ -1,0 +1,6 @@
+{
+  "name": "Indian Stock Pattern Scanner",
+  "description": "Real-time technical chart pattern scanner for Indian NSE and BSE stocks, featuring automated detection of classical patterns, interactive charts, and AI-powered visual analysis insights.",
+  "requestFramePermissions": ["notifications"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
